@@ -60,4 +60,4 @@ Truy cập:
 http://localhost/lab7/public/
 
 ## 8. Phiên bản
-Version 1.0.0
+Version 1.1.0
